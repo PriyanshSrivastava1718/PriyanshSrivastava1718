@@ -184,18 +184,18 @@ A hands-on repository documenting my web development learning journey through pr
 
 ### LeetCode
 
-- **295 problems solved**
-- **100 Medium problems solved**
-- Maximum streak: 117 days.
+- **335 problems solved**
+- **117 Medium problems solved**
+- Maximum streak: 144 days.
 - Focused on pattern recognition, independent problem-solving, and long-term retention.
 
 🔗 [LeetCode Profile](https://leetcode.com/u/PriyanshSrivastava17/)
 
 ### HackerRank
 
-- **13,900+ Hackos**
+- **14,310+ Hackos**
 - ⭐⭐⭐⭐ Problem Solving
-- ⭐⭐⭐⭐ C++
+- ⭐⭐⭐⭐⭐ C++
 - ⭐ Python
 - ⭐ C
 
